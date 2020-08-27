@@ -1,4 +1,5 @@
-
+# **FINAL Working, Usable, and Installable Compact Set Up**
+If running into odd problems and using errors, check [these](https://github.com/aniljp97/My-Daily-Rep-Counter/wiki/P2-FINAL-Working,-Usable,-and-Installable-Compact-Set-Up#quick-fixes) for a possible fix.
 
 # Purpose
 An electronic that can count the amount of reps done accurately on a door mounted pull-up bar. It is attached at the top of the door frame, the sensor directly under the frame to detect when a users head reaches over the bar. It will only count pull-ups for the day so it will reset reps counted to zero at 4am. It has a display to show the amount of reps made of that day showing at all times. 
@@ -84,7 +85,7 @@ Congrats! Nothing else needs to be done. If ever its wanted to manually reset th
 
 [POV of installed, complete set up in use](https://www.youtube.com/watch?v=ZEm96FG8lHE)
 
-### Quick Fixes
+# Quick Fixes
 For best ultrasonic sensor reads, have the left eye (R) 
 pointing directly at the center of head.
 
@@ -95,8 +96,6 @@ Keep the printTime() method used for printing the RTC time to Serial commented a
 The I/O Base Shield can be set to 3V or 5V. Make sure it is set to 5V.
 
 When the Ultrasonic sensor is reading over its max range (around 400cm), sometimes it takes a while for it to get that signal back. Therefore, sometimes the first rep done after not attempting any for a decent amount of time may take the sensor a while longer than usual to read.
-
-### Miscellaneous 
 
 # Conclusion
 ### Project State
