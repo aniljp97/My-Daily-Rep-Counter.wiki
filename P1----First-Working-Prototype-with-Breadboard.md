@@ -23,6 +23,7 @@ Note: In complete construction of all module wiring together, Trig and Echo are 
 ![Entire wiring image](https://github.com/aniljp97/My-Daily-Rep-Counter/blob/master/P1/Images/entire%20wiring%20set%20up.jpg)
 
 # Code
+<video src="https://github.com/aniljp97/My-Daily-Rep-Counter/blob/master/P1/Videos/Source%20Code%20Walk-through.mp4" width="320" height="200" controls preload></video>
 [Code Video Run-through](https://github.com/aniljp97/My-Daily-Rep-Counter/blob/master/P1/Videos/Source%20Code%20Walk-through.mp4)
 ### Global Definitions
 Pins are set up for the ultrasonic sensor and digit display. Note that the digit1 variable is PWM connection for the right-most digit, digit2 the second to the far right, digit3 the second to the far left, and digit4 the left-most digit. 
